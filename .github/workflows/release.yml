@@ -195,6 +195,8 @@ jobs:
           name: ${{ matrix.artifact_name }}
           path: ${{ matrix.artifact_name }}.${{ matrix.archive_format }}
           if-no-files-found: error
+          # Only needed to hand files to the release job; the release keeps the real copies.
+          retention-days: 1
 
   release:
     name: Create GitHub Release
