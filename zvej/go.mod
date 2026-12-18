@@ -2,7 +2,7 @@ module github.com/moscait/vej/zvej
 
 go 1.26.11
 
-require github.com/openziti/sdk-golang v1.8.4
+require github.com/openziti/sdk-golang v1.8.5
 
 require (
 	github.com/cenkalti/backoff/v4 v4.3.0 // indirect
